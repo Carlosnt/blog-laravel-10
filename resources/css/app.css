@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+[x-cloak] { display: none !important; }
+
+html.dark .only-light{
+    display:none;
+}
+html:not(.dark) .only-dark{
+    display:none;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+    height: 7px;
+}
+
+::-webkit-scrollbar-track{
+    background: #2D3748;
+}
+
+html.dark{
+    ::-webkit-scrollbar-thumb{
+        background: #2e31dc;
+    }
+}
+::-webkit-scrollbar-thumb{
+    background: #CBD5E0;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: #718096;
+}
+
+nav a{
+    position: relative;
+}
+
+nav a .icon-arrow{
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    transition: 0.5s;
+}
+nav a>ul{
+    position: absolute;
+    padding: 1px;
+    margin: 0 0 0 20px;
+}
+
+nav a>ul li{
+    height: 25px;
+    line-height: 2px;
+    font-size: 20px;
+    padding: 1px 1px 1px 20px;
+    font-weight: normal;
+    border-left: 1px solid #fff0f0;
+    margin: 5px;
+    color: #fff0f0;
+    cursor: pointer;
+}
+

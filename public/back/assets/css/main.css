@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&display=swap');
+
+@import "tailwindcss/base";
+
+@import "tailwindcss/components";
+
+@import "tailwindcss/utilities";
+
+[x-cloak] { display: none !important; }
+
+::-webkit-scrollbar {
+  width: 3px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track{
+  background: #2D3748;
+}
+
+::-webkit-scrollbar-thumb{
+  background: #CBD5E0;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: #718096;
+}
+nav a{
+    position: relative;
+}
+nav ul li a .icon-arrow{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    transition: 0.5s;
+}
+
+nav ul li a>ul{
+    position: absolute;
+    padding: 1px;
+    margin: 0 0 0 20px;
+}
+
+nav a>ul li{
+    height: 25px;
+    line-height: 2px;
+    font-size: 20px;
+    padding: 1px 1px 1px 20px;
+    font-weight: normal;
+    border-left: 1px solid #fff0f0;
+    margin: 5px;
+    color: #fff0f0;
+    cursor: pointer;
+}
+
+
